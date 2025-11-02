@@ -1,0 +1,59 @@
+* {
+    box-sizing: border-box;
+}
+
+.carusel {
+    margin: 50px auto;
+}
+
+.carusel h3 {
+    text-align: center;
+    margin: 10px 0;
+}
+
+.carousel h1 {
+    text-align: center;
+    margin: 200px 0;
+}
+
+.images {
+    width: 90%;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content: center;
+}
+
+.images h1 {
+    font-size: 50px;
+    text-align: center;
+}
+
+
+
+
+.index {
+    width: 100px;
+    height: 10px;
+    background: #ccc;
+    border-radius: 20px;
+    transition: 1s;
+}
+
+.index-active {
+    width: 100px;
+    height: 10px;
+    border-radius: 20px;
+    background: #424242;
+    transition: 1s;
+}
+
+.container-for-index {
+    justify-content: center;
+    display: flex;
+    gap: 40px;
+    position: relative;
+    top: 200px;
+    transition: 1s;
+}
