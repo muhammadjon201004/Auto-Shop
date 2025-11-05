@@ -39,10 +39,15 @@
     justify-content: center;
 }
 
-.category:hover {
+/* .category:hover {
     box-shadow: 0 10px 70px rgba(0, 0, 0, 0.522);
     cursor: pointer;
     width: 440px;
     height: 120px;
     position: relative;
+} */
+.category:hover {
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    border: none;
 }
