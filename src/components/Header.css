@@ -1,0 +1,138 @@
+.top-part {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 30px;
+}
+
+.second-section {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.name-company {
+  font-family: 'Arial', sans-serif;
+  font-style: italic;
+  font-size: 30px;
+  font-weight: bold;
+  color: #5946D7;
+  margin-left: 10px;
+}
+
+.first-section {
+  display: flex;
+  align-items: center;
+}
+
+.adress {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sing-in {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icon-hed {
+  width: 24px;
+  height: 24px;
+  color: #5946D7;
+}
+
+.select-town {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  color: #1B1D1F;
+  align-items: center;
+}
+
+.select-tell {
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 22px;
+  color: #1B1D1F;
+}
+
+.line {
+  width: 99.89%;
+  border: 1px solid #E3E3E8;
+}
+
+.all-category {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  width: 168px;
+  height: 44px;
+  border-radius: 8px;
+  background: #6B59CC;
+  color: white;
+  box-sizing: border-box;
+  padding: 10px;
+}
+
+.cate {
+  width: 25px;
+  height: 25px;
+}
+
+
+.basket {
+  display: flex;
+  width: 167px;
+  height: 44px;
+  background: #d0d0d021;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+
+.item-products {
+  width: 20px;
+  height: 20px;
+  background: #FB6019;
+  display: flex;
+  border-radius: 50%;
+  box-sizing: border-box;
+  color: white;
+  align-items: center;
+  justify-content: center;
+}
+
+.bottom-part {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+  padding: 10px 30px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+.bascet {
+  color: black;
+  text-decoration: double;
+  list-style: none;
+  list-style: none;
+  outline: none;
+}
+
+.sell-your-car {
+  text-decoration: none;
+  outline: none;
+}
+
+.logo {
+  text-decoration: none;
+
+}
